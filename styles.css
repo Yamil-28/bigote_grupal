@@ -1,0 +1,18 @@
+.cabeza{
+    color:black;
+}
+.ojos{
+    color:black;
+}
+.detalles{
+    color:black;
+}
+.bigote{
+    color:black;
+}
+.bigote::after{
+    content: '';
+}
+.bigote::before{
+    content: '';
+}
